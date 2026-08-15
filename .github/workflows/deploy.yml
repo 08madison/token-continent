@@ -2,7 +2,7 @@ name: Deploy Token Continent to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [news-site]
   workflow_dispatch:
 
 permissions:
